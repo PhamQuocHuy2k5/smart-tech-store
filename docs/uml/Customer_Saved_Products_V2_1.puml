@@ -1,0 +1,25 @@
+@startuml
+skinparam shadowing false
+title STS – Save, compare and view real catalog products (V2.1)
+actor "Customer" as Customer
+participant "React ProductCard" as UI
+participant "Browser localStorage" as Store
+participant "SavedProducts page" as Saved
+participant "ASP.NET Core API" as API
+database "SQL Server" as DB
+Customer -> UI: Click Save or Compare
+UI -> Store: Persist product slug\n(saved list / compare <= 4)
+Store --> UI: Saved list updated
+Customer -> Saved: Open Saved & Compare
+Saved -> Store: Read saved slugs
+Store --> Saved: Product slug array
+loop For each saved slug
+ Saved -> API: GET /api/products/{slug}
+ API -> DB: Read active product, SKU and inventory
+ DB --> API: Current catalogue record
+ API --> Saved: Product details
+end
+Saved --> Customer: Render real records or explicit error
+note over Store: Browser-only persistence. No account sync.
+note over API: Price and stock reflect SQL, not frontend mock data.
+@enduml

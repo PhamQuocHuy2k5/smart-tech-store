@@ -1,0 +1,36 @@
+@startuml
+!theme plain
+title AD-AI-01 - Quy trình dự báo nhu cầu và hỗ trợ nhập hàng
+start
+:Admin yêu cầu chạy dự báo;
+:Backend đọc lịch sử bán hàng hợp lệ;
+if (Đủ dữ liệu chuỗi thời gian?) then (Không)
+ :Trả thông báo thiếu dữ liệu;
+ stop
+else (Có)
+ :Tổng hợp theo tuần và đánh dấu kỳ hết hàng;
+ :Tạo đặc trưng lag chỉ từ quá khứ;
+ :Expanding-window backtest;
+ fork
+  :Đánh giá Moving Average baseline;
+ fork again
+  :Đánh giá Random Forest;
+ end fork
+ :Tính MAE, RMSE, WAPE;
+ :Huấn luyện trên dữ liệu lịch sử đủ điều kiện;
+ :Tạo dự báo 4 tuần;
+ :Lưu ForecastRun và DemandForecast;
+ :Tính đề xuất nhập dựa trên tồn kho;
+ note right
+  Quy tắc nhập kho V0.1 còn sơ khởi,
+  chưa xét đầy đủ hàng đang về/lead time.
+ end note
+ :Admin xem kết quả và sai số;
+ if (Admin duyệt đề xuất?) then (Có)
+  :Lưu trạng thái đề xuất đã duyệt;
+ else (Không)
+  :Giữ đề xuất chưa duyệt;
+ endif
+endif
+stop
+@enduml

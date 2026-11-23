@@ -1,0 +1,31 @@
+@startuml
+hide footbox
+title UC-ORD-07 - Khách hủy đơn COD chờ xác nhận
+actor "Khách hàng" as Customer
+boundary "React Account" as UI
+control "ASP.NET Core API" as API
+database "SQL Server" as DB
+Customer -> UI : Chọn hủy đơn / xác nhận
+UI -> API : POST /api/orders/my/{id}/cancel [JWT]
+API -> DB : Begin transaction Serializable
+API -> DB : Tìm Order theo id AND UserId
+alt Không thuộc quyền khách
+ API --> UI : 404 Not Found
+else Đơn không chờ xác nhận COD
+ API --> UI : 409 Conflict
+else Đơn hợp lệ
+ loop Mỗi OrderItem theo VariantId
+  API -> DB : Kiểm tra Reserved >= Quantity
+  alt Số lượng giữ kho không khớp
+   API --> UI : 409 Conflict / rollback
+  else Hợp lệ
+   API -> DB : Reserved -= Quantity
+  end
+ end
+ API -> DB : Order.Status=Cancelled, AuditLog, Notification
+ API -> DB : SaveChanges + Commit
+ API --> UI : 200 Cancelled
+ UI -> API : GET /api/orders/my
+ API --> UI : Danh sách đơn cập nhật
+end
+@enduml

@@ -1,0 +1,4 @@
+AI regression: python -m pytest -q (working directory ai-service)
+29 passed in 4.11s
+Frontend npm run build: failed because TypeScript dependencies unavailable (tsc may not be resolved)
+.NET SDK: unavailable; C# build and SQL Server integration not executed.

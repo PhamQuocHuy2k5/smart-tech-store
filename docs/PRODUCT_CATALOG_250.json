@@ -1,0 +1,2502 @@
+[
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air M2 13-inch (Midnight)",
+    "slug": "macbook-air-m2-midnight",
+    "brand": "Apple",
+    "variant_label": "MacBook Air M2 13 inch",
+    "photo": "M2 Macbook Air Midnight model - 1.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air M2 13-inch (Starlight)",
+    "slug": "macbook-air-m2-starlight",
+    "brand": "Apple",
+    "variant_label": "MacBook Air M2 13 inch",
+    "photo": "M2 Macbook Air Starlight model.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Dell XPS 13 9350",
+    "slug": "dell-xps-13-9350",
+    "brand": "Dell",
+    "variant_label": "XPS 13 9350",
+    "photo": "Dell XPS 13 9350.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo ThinkPad X1 Carbon Gen 7",
+    "slug": "thinkpad-x1-carbon-gen7",
+    "brand": "Lenovo",
+    "variant_label": "ThinkPad X1 Carbon Gen 7",
+    "photo": "ThinkPad X1 Carbon gen7 (0).jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air 15-inch",
+    "slug": "macbook-air-15",
+    "brand": "Apple",
+    "variant_label": "MacBook Air 15 inch",
+    "photo": "Macbook Air 15 inch - 1.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 15",
+    "slug": "iphone-15",
+    "brand": "Apple",
+    "variant_label": "iPhone 15",
+    "photo": "Apple iPhone 15.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 15 Pink",
+    "slug": "iphone-15-pink",
+    "brand": "Apple",
+    "variant_label": "iPhone 15 màu hồng",
+    "photo": "Apple iPhone 15 Pink (November 1, 2024).jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S24",
+    "slug": "samsung-galaxy-s24",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S24",
+    "photo": "Samsung Galaxy S24.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S24 Ultra",
+    "slug": "samsung-galaxy-s24-ultra",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S24 Ultra",
+    "photo": "Samsung Galaxy S24 Ultra.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S23",
+    "slug": "samsung-galaxy-s23",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S23",
+    "photo": "Samsung Galaxy S23 Series.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech MX Master 3S",
+    "slug": "logitech-mx-master-3s",
+    "brand": "Logitech",
+    "variant_label": "MX Master 3S",
+    "photo": "Logitech MX Master 3S HS09.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech G502 HERO",
+    "slug": "logitech-g502-hero",
+    "brand": "Logitech",
+    "variant_label": "G502 HERO",
+    "photo": "Logitech G502 Hero.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Apple AirPods Pro (2nd generation)",
+    "slug": "airpods-pro-2",
+    "brand": "Apple",
+    "variant_label": "AirPods Pro 2",
+    "photo": "AirPods Pro (2nd generation).jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Sony PlayStation 5",
+    "slug": "sony-playstation-5",
+    "brand": "Sony",
+    "variant_label": "PlayStation 5",
+    "photo": "Playstation 5.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Nintendo Switch OLED",
+    "slug": "nintendo-switch-oled",
+    "brand": "Nintendo",
+    "variant_label": "Nintendo Switch OLED",
+    "photo": "Nintendo Switch OLED Model.jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Valve Steam Deck",
+    "slug": "valve-steam-deck",
+    "brand": "Valve",
+    "variant_label": "Steam Deck",
+    "photo": "Steam Deck (front).jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad Pro 12.9-inch (2020)",
+    "slug": "ipad-pro-129-2020",
+    "brand": "Apple",
+    "variant_label": "iPad Pro 12.9 2020",
+    "photo": "12.9-inch iPad Pro (2020).jpg",
+    "photo_type": "wikimedia_filename"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 15 Plus",
+    "slug": "apple-iphone-15-plus",
+    "brand": "Apple",
+    "variant_label": "iPhone 15 Plus",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 15 Pro",
+    "slug": "apple-iphone-15-pro",
+    "brand": "Apple",
+    "variant_label": "iPhone 15 Pro",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 15 Pro Max",
+    "slug": "apple-iphone-15-pro-max",
+    "brand": "Apple",
+    "variant_label": "iPhone 15 Pro Max",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 16",
+    "slug": "apple-iphone-16",
+    "brand": "Apple",
+    "variant_label": "iPhone 16",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 16 Plus",
+    "slug": "apple-iphone-16-plus",
+    "brand": "Apple",
+    "variant_label": "iPhone 16 Plus",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 16 Pro",
+    "slug": "apple-iphone-16-pro",
+    "brand": "Apple",
+    "variant_label": "iPhone 16 Pro",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 16 Pro Max",
+    "slug": "apple-iphone-16-pro-max",
+    "brand": "Apple",
+    "variant_label": "iPhone 16 Pro Max",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 16e",
+    "slug": "apple-iphone-16e",
+    "brand": "Apple",
+    "variant_label": "iPhone 16e",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 17",
+    "slug": "apple-iphone-17",
+    "brand": "Apple",
+    "variant_label": "iPhone 17",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 17 Pro",
+    "slug": "apple-iphone-17-pro",
+    "brand": "Apple",
+    "variant_label": "iPhone 17 Pro",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Apple iPhone 17 Pro Max",
+    "slug": "apple-iphone-17-pro-max",
+    "brand": "Apple",
+    "variant_label": "iPhone 17 Pro Max",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S23 Ultra",
+    "slug": "samsung-galaxy-s23-ultra",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S23 Ultra",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S24+",
+    "slug": "samsung-galaxy-s24-plus",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S24+",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S25",
+    "slug": "samsung-galaxy-s25",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S25",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S25+",
+    "slug": "samsung-galaxy-s25-plus",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S25+",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy S25 Ultra",
+    "slug": "samsung-galaxy-s25-ultra",
+    "brand": "Samsung",
+    "variant_label": "Galaxy S25 Ultra",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy Z Fold6",
+    "slug": "samsung-galaxy-z-fold6",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Z Fold6",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy Z Flip6",
+    "slug": "samsung-galaxy-z-flip6",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Z Flip6",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy A35 5G",
+    "slug": "samsung-galaxy-a35-5g",
+    "brand": "Samsung",
+    "variant_label": "Galaxy A35 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Samsung Galaxy A55 5G",
+    "slug": "samsung-galaxy-a55-5g",
+    "brand": "Samsung",
+    "variant_label": "Galaxy A55 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Xiaomi 14",
+    "slug": "xiaomi-xiaomi-14",
+    "brand": "Xiaomi",
+    "variant_label": "Xiaomi 14",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Xiaomi 14 Ultra",
+    "slug": "xiaomi-xiaomi-14-ultra",
+    "brand": "Xiaomi",
+    "variant_label": "Xiaomi 14 Ultra",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Xiaomi 15",
+    "slug": "xiaomi-xiaomi-15",
+    "brand": "Xiaomi",
+    "variant_label": "Xiaomi 15",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Xiaomi 15 Ultra",
+    "slug": "xiaomi-xiaomi-15-ultra",
+    "brand": "Xiaomi",
+    "variant_label": "Xiaomi 15 Ultra",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Redmi Note 13",
+    "slug": "xiaomi-redmi-note-13",
+    "brand": "Xiaomi",
+    "variant_label": "Redmi Note 13",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Redmi Note 13 Pro 5G",
+    "slug": "xiaomi-redmi-note-13-pro-5g",
+    "brand": "Xiaomi",
+    "variant_label": "Redmi Note 13 Pro 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Redmi Note 14",
+    "slug": "xiaomi-redmi-note-14",
+    "brand": "Xiaomi",
+    "variant_label": "Redmi Note 14",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Xiaomi Redmi Note 14 Pro 5G",
+    "slug": "xiaomi-redmi-note-14-pro-5g",
+    "brand": "Xiaomi",
+    "variant_label": "Redmi Note 14 Pro 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "POCO POCO X6 Pro",
+    "slug": "poco-poco-x6-pro",
+    "brand": "POCO",
+    "variant_label": "POCO X6 Pro",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "POCO POCO F6",
+    "slug": "poco-poco-f6",
+    "brand": "POCO",
+    "variant_label": "POCO F6",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "OPPO Find X8 Pro",
+    "slug": "oppo-find-x8-pro",
+    "brand": "OPPO",
+    "variant_label": "Find X8 Pro",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "OPPO Reno11 F 5G",
+    "slug": "oppo-reno11-f-5g",
+    "brand": "OPPO",
+    "variant_label": "Reno11 F 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "OPPO Reno12 5G",
+    "slug": "oppo-reno12-5g",
+    "brand": "OPPO",
+    "variant_label": "Reno12 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "OPPO Reno13 5G",
+    "slug": "oppo-reno13-5g",
+    "brand": "OPPO",
+    "variant_label": "Reno13 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "vivo V30 5G",
+    "slug": "vivo-v30-5g",
+    "brand": "vivo",
+    "variant_label": "V30 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "vivo V40 5G",
+    "slug": "vivo-v40-5g",
+    "brand": "vivo",
+    "variant_label": "V40 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "realme GT 6",
+    "slug": "realme-gt-6",
+    "brand": "realme",
+    "variant_label": "GT 6",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "realme 12 Pro+ 5G",
+    "slug": "realme-12-pro-plus-5g",
+    "brand": "realme",
+    "variant_label": "12 Pro+ 5G",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "HONOR Magic6 Pro",
+    "slug": "honor-magic6-pro",
+    "brand": "HONOR",
+    "variant_label": "Magic6 Pro",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Điện thoại",
+    "category_slug": "dien-thoai",
+    "name": "Google Pixel 9",
+    "slug": "google-pixel-9",
+    "brand": "Google",
+    "variant_label": "Pixel 9",
+    "photo": "/catalog/dien-thoai.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air 13-inch M2",
+    "slug": "apple-macbook-air-13-inch-m2",
+    "brand": "Apple",
+    "variant_label": "MacBook Air 13-inch M2",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air 15-inch M2",
+    "slug": "apple-macbook-air-15-inch-m2",
+    "brand": "Apple",
+    "variant_label": "MacBook Air 15-inch M2",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air 13-inch M3",
+    "slug": "apple-macbook-air-13-inch-m3",
+    "brand": "Apple",
+    "variant_label": "MacBook Air 13-inch M3",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air 15-inch M3",
+    "slug": "apple-macbook-air-15-inch-m3",
+    "brand": "Apple",
+    "variant_label": "MacBook Air 15-inch M3",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air 13-inch M4",
+    "slug": "apple-macbook-air-13-inch-m4",
+    "brand": "Apple",
+    "variant_label": "MacBook Air 13-inch M4",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Air 15-inch M4",
+    "slug": "apple-macbook-air-15-inch-m4",
+    "brand": "Apple",
+    "variant_label": "MacBook Air 15-inch M4",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Pro 14-inch M3",
+    "slug": "apple-macbook-pro-14-inch-m3",
+    "brand": "Apple",
+    "variant_label": "MacBook Pro 14-inch M3",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Apple MacBook Pro 16-inch M3 Max",
+    "slug": "apple-macbook-pro-16-inch-m3-max",
+    "brand": "Apple",
+    "variant_label": "MacBook Pro 16-inch M3 Max",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS Vivobook 15 X1504",
+    "slug": "asus-vivobook-15-x1504",
+    "brand": "ASUS",
+    "variant_label": "Vivobook 15 X1504",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS Vivobook 16 X1605",
+    "slug": "asus-vivobook-16-x1605",
+    "brand": "ASUS",
+    "variant_label": "Vivobook 16 X1605",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS Vivobook S 14 OLED",
+    "slug": "asus-vivobook-s-14-oled",
+    "brand": "ASUS",
+    "variant_label": "Vivobook S 14 OLED",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS Zenbook 14 OLED UX3405",
+    "slug": "asus-zenbook-14-oled-ux3405",
+    "brand": "ASUS",
+    "variant_label": "Zenbook 14 OLED UX3405",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS TUF Gaming F15 FX507",
+    "slug": "asus-tuf-gaming-f15-fx507",
+    "brand": "ASUS",
+    "variant_label": "TUF Gaming F15 FX507",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS TUF Gaming A15 FA507",
+    "slug": "asus-tuf-gaming-a15-fa507",
+    "brand": "ASUS",
+    "variant_label": "TUF Gaming A15 FA507",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS ROG Strix G16 G614",
+    "slug": "asus-rog-strix-g16-g614",
+    "brand": "ASUS",
+    "variant_label": "ROG Strix G16 G614",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "ASUS ROG Zephyrus G14 GA403",
+    "slug": "asus-rog-zephyrus-g14-ga403",
+    "brand": "ASUS",
+    "variant_label": "ROG Zephyrus G14 GA403",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo IdeaPad Slim 3 15IRH8",
+    "slug": "lenovo-ideapad-slim-3-15irh8",
+    "brand": "Lenovo",
+    "variant_label": "IdeaPad Slim 3 15IRH8",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo IdeaPad Slim 5 14IRL8",
+    "slug": "lenovo-ideapad-slim-5-14irl8",
+    "brand": "Lenovo",
+    "variant_label": "IdeaPad Slim 5 14IRL8",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo ThinkPad X1 Carbon Gen 11",
+    "slug": "lenovo-thinkpad-x1-carbon-gen-11",
+    "brand": "Lenovo",
+    "variant_label": "ThinkPad X1 Carbon Gen 11",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo ThinkPad X1 Carbon Gen 12",
+    "slug": "lenovo-thinkpad-x1-carbon-gen-12",
+    "brand": "Lenovo",
+    "variant_label": "ThinkPad X1 Carbon Gen 12",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo ThinkBook 14 G6",
+    "slug": "lenovo-thinkbook-14-g6",
+    "brand": "Lenovo",
+    "variant_label": "ThinkBook 14 G6",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo LOQ 15IRH8",
+    "slug": "lenovo-loq-15irh8",
+    "brand": "Lenovo",
+    "variant_label": "LOQ 15IRH8",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Lenovo Legion 5 16IRX9",
+    "slug": "lenovo-legion-5-16irx9",
+    "brand": "Lenovo",
+    "variant_label": "Legion 5 16IRX9",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Dell XPS 13 9340",
+    "slug": "dell-xps-13-9340",
+    "brand": "Dell",
+    "variant_label": "XPS 13 9340",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Dell Inspiron 15 3530",
+    "slug": "dell-inspiron-15-3530",
+    "brand": "Dell",
+    "variant_label": "Inspiron 15 3530",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Dell Latitude 5450",
+    "slug": "dell-latitude-5450",
+    "brand": "Dell",
+    "variant_label": "Latitude 5450",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Dell Alienware m16 R2",
+    "slug": "dell-alienware-m16-r2",
+    "brand": "Dell",
+    "variant_label": "Alienware m16 R2",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "HP Pavilion 15-eg",
+    "slug": "hp-pavilion-15-eg",
+    "brand": "HP",
+    "variant_label": "Pavilion 15-eg",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "HP Envy x360 14",
+    "slug": "hp-envy-x360-14",
+    "brand": "HP",
+    "variant_label": "Envy x360 14",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "HP Victus 15-fa",
+    "slug": "hp-victus-15-fa",
+    "brand": "HP",
+    "variant_label": "Victus 15-fa",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "HP Omen 16",
+    "slug": "hp-omen-16",
+    "brand": "HP",
+    "variant_label": "Omen 16",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Acer Aspire 5 A515",
+    "slug": "acer-aspire-5-a515",
+    "brand": "Acer",
+    "variant_label": "Aspire 5 A515",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Acer Swift Go 14 OLED",
+    "slug": "acer-swift-go-14-oled",
+    "brand": "Acer",
+    "variant_label": "Swift Go 14 OLED",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Acer Nitro V 15 ANV15",
+    "slug": "acer-nitro-v-15-anv15",
+    "brand": "Acer",
+    "variant_label": "Nitro V 15 ANV15",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Laptop",
+    "category_slug": "laptop",
+    "name": "Acer Predator Helios Neo 16",
+    "slug": "acer-predator-helios-neo-16",
+    "brand": "Acer",
+    "variant_label": "Predator Helios Neo 16",
+    "photo": "/catalog/laptop.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad 10th generation",
+    "slug": "apple-ipad-10th-generation",
+    "brand": "Apple",
+    "variant_label": "iPad 10th generation",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad A16",
+    "slug": "apple-ipad-a16",
+    "brand": "Apple",
+    "variant_label": "iPad A16",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad mini 6",
+    "slug": "apple-ipad-mini-6",
+    "brand": "Apple",
+    "variant_label": "iPad mini 6",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad mini A17 Pro",
+    "slug": "apple-ipad-mini-a17-pro",
+    "brand": "Apple",
+    "variant_label": "iPad mini A17 Pro",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad Air 11-inch M2",
+    "slug": "apple-ipad-air-11-inch-m2",
+    "brand": "Apple",
+    "variant_label": "iPad Air 11-inch M2",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad Air 13-inch M2",
+    "slug": "apple-ipad-air-13-inch-m2",
+    "brand": "Apple",
+    "variant_label": "iPad Air 13-inch M2",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad Pro 11-inch M4",
+    "slug": "apple-ipad-pro-11-inch-m4",
+    "brand": "Apple",
+    "variant_label": "iPad Pro 11-inch M4",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Apple iPad Pro 13-inch M4",
+    "slug": "apple-ipad-pro-13-inch-m4",
+    "brand": "Apple",
+    "variant_label": "iPad Pro 13-inch M4",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Samsung Galaxy Tab S9",
+    "slug": "samsung-galaxy-tab-s9",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Tab S9",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Samsung Galaxy Tab S9 Ultra",
+    "slug": "samsung-galaxy-tab-s9-ultra",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Tab S9 Ultra",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Samsung Galaxy Tab S10+",
+    "slug": "samsung-galaxy-tab-s10-plus",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Tab S10+",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Samsung Galaxy Tab S10 Ultra",
+    "slug": "samsung-galaxy-tab-s10-ultra",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Tab S10 Ultra",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Samsung Galaxy Tab S10 FE",
+    "slug": "samsung-galaxy-tab-s10-fe",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Tab S10 FE",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Samsung Galaxy Tab A9",
+    "slug": "samsung-galaxy-tab-a9",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Tab A9",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Samsung Galaxy Tab A9+",
+    "slug": "samsung-galaxy-tab-a9-plus",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Tab A9+",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Xiaomi Xiaomi Pad 6",
+    "slug": "xiaomi-xiaomi-pad-6",
+    "brand": "Xiaomi",
+    "variant_label": "Xiaomi Pad 6",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Xiaomi Xiaomi Pad 7",
+    "slug": "xiaomi-xiaomi-pad-7",
+    "brand": "Xiaomi",
+    "variant_label": "Xiaomi Pad 7",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Xiaomi Redmi Pad Pro",
+    "slug": "xiaomi-redmi-pad-pro",
+    "brand": "Xiaomi",
+    "variant_label": "Redmi Pad Pro",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Máy tính bảng",
+    "category_slug": "may-tinh-bang",
+    "name": "Lenovo Tab M11",
+    "slug": "lenovo-tab-m11",
+    "brand": "Lenovo",
+    "variant_label": "Tab M11",
+    "photo": "/catalog/may-tinh-bang.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Apple Watch Series 9",
+    "slug": "apple-watch-series-9",
+    "brand": "Apple",
+    "variant_label": "Watch Series 9",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Apple Watch Series 10",
+    "slug": "apple-watch-series-10",
+    "brand": "Apple",
+    "variant_label": "Watch Series 10",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Apple Watch Series 11",
+    "slug": "apple-watch-series-11",
+    "brand": "Apple",
+    "variant_label": "Watch Series 11",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Apple Watch Ultra 2",
+    "slug": "apple-watch-ultra-2",
+    "brand": "Apple",
+    "variant_label": "Watch Ultra 2",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Apple Watch Ultra 3",
+    "slug": "apple-watch-ultra-3",
+    "brand": "Apple",
+    "variant_label": "Watch Ultra 3",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Apple Watch SE 2",
+    "slug": "apple-watch-se-2",
+    "brand": "Apple",
+    "variant_label": "Watch SE 2",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Samsung Galaxy Watch6",
+    "slug": "samsung-galaxy-watch6",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Watch6",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Samsung Galaxy Watch6 Classic",
+    "slug": "samsung-galaxy-watch6-classic",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Watch6 Classic",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Samsung Galaxy Watch7",
+    "slug": "samsung-galaxy-watch7",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Watch7",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Samsung Galaxy Watch8",
+    "slug": "samsung-galaxy-watch8",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Watch8",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Samsung Galaxy Watch Ultra",
+    "slug": "samsung-galaxy-watch-ultra",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Watch Ultra",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Garmin Forerunner 165",
+    "slug": "garmin-forerunner-165",
+    "brand": "Garmin",
+    "variant_label": "Forerunner 165",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Garmin Forerunner 265",
+    "slug": "garmin-forerunner-265",
+    "brand": "Garmin",
+    "variant_label": "Forerunner 265",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Garmin Forerunner 965",
+    "slug": "garmin-forerunner-965",
+    "brand": "Garmin",
+    "variant_label": "Forerunner 965",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Garmin Venu 3",
+    "slug": "garmin-venu-3",
+    "brand": "Garmin",
+    "variant_label": "Venu 3",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Garmin Fenix 8",
+    "slug": "garmin-fenix-8",
+    "brand": "Garmin",
+    "variant_label": "Fenix 8",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Huawei Watch GT 5",
+    "slug": "huawei-watch-gt-5",
+    "brand": "Huawei",
+    "variant_label": "Watch GT 5",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Huawei Watch GT 5 Pro",
+    "slug": "huawei-watch-gt-5-pro",
+    "brand": "Huawei",
+    "variant_label": "Watch GT 5 Pro",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Xiaomi Redmi Watch 5",
+    "slug": "xiaomi-redmi-watch-5",
+    "brand": "Xiaomi",
+    "variant_label": "Redmi Watch 5",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Đồng hồ thông minh",
+    "category_slug": "dong-ho",
+    "name": "Amazfit Balance",
+    "slug": "amazfit-balance",
+    "brand": "Amazfit",
+    "variant_label": "Balance",
+    "photo": "/catalog/dong-ho.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Apple AirPods 4",
+    "slug": "apple-airpods-4",
+    "brand": "Apple",
+    "variant_label": "AirPods 4",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Apple AirPods Pro 2",
+    "slug": "apple-airpods-pro-2",
+    "brand": "Apple",
+    "variant_label": "AirPods Pro 2",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Apple AirPods Pro 3",
+    "slug": "apple-airpods-pro-3",
+    "brand": "Apple",
+    "variant_label": "AirPods Pro 3",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Apple AirPods Max",
+    "slug": "apple-airpods-max",
+    "brand": "Apple",
+    "variant_label": "AirPods Max",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Samsung Galaxy Buds FE",
+    "slug": "samsung-galaxy-buds-fe",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Buds FE",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Samsung Galaxy Buds3",
+    "slug": "samsung-galaxy-buds3",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Buds3",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Samsung Galaxy Buds3 Pro",
+    "slug": "samsung-galaxy-buds3-pro",
+    "brand": "Samsung",
+    "variant_label": "Galaxy Buds3 Pro",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Sony WH-1000XM4",
+    "slug": "sony-wh-1000xm4",
+    "brand": "Sony",
+    "variant_label": "WH-1000XM4",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Sony WH-1000XM5",
+    "slug": "sony-wh-1000xm5",
+    "brand": "Sony",
+    "variant_label": "WH-1000XM5",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Sony WH-1000XM6",
+    "slug": "sony-wh-1000xm6",
+    "brand": "Sony",
+    "variant_label": "WH-1000XM6",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Sony WF-1000XM5",
+    "slug": "sony-wf-1000xm5",
+    "brand": "Sony",
+    "variant_label": "WF-1000XM5",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Sony ULT WEAR",
+    "slug": "sony-ult-wear",
+    "brand": "Sony",
+    "variant_label": "ULT WEAR",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Tune 520BT",
+    "slug": "jbl-tune-520bt",
+    "brand": "JBL",
+    "variant_label": "Tune 520BT",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Tune 770NC",
+    "slug": "jbl-tune-770nc",
+    "brand": "JBL",
+    "variant_label": "Tune 770NC",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Live 770NC",
+    "slug": "jbl-live-770nc",
+    "brand": "JBL",
+    "variant_label": "Live 770NC",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Flip 6",
+    "slug": "jbl-flip-6",
+    "brand": "JBL",
+    "variant_label": "Flip 6",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Flip 7",
+    "slug": "jbl-flip-7",
+    "brand": "JBL",
+    "variant_label": "Flip 7",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Charge 5",
+    "slug": "jbl-charge-5",
+    "brand": "JBL",
+    "variant_label": "Charge 5",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Charge 6",
+    "slug": "jbl-charge-6",
+    "brand": "JBL",
+    "variant_label": "Charge 6",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "JBL Boombox 3",
+    "slug": "jbl-boombox-3",
+    "brand": "JBL",
+    "variant_label": "Boombox 3",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Marshall Major V",
+    "slug": "marshall-major-v",
+    "brand": "Marshall",
+    "variant_label": "Major V",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Marshall Monitor III ANC",
+    "slug": "marshall-monitor-iii-anc",
+    "brand": "Marshall",
+    "variant_label": "Monitor III ANC",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Marshall Emberton III",
+    "slug": "marshall-emberton-iii",
+    "brand": "Marshall",
+    "variant_label": "Emberton III",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Marshall Middleton",
+    "slug": "marshall-middleton",
+    "brand": "Marshall",
+    "variant_label": "Middleton",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Soundcore Liberty 4 NC",
+    "slug": "soundcore-liberty-4-nc",
+    "brand": "Soundcore",
+    "variant_label": "Liberty 4 NC",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Soundcore Space One",
+    "slug": "soundcore-space-one",
+    "brand": "Soundcore",
+    "variant_label": "Space One",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Soundcore Life Q30",
+    "slug": "soundcore-life-q30",
+    "brand": "Soundcore",
+    "variant_label": "Life Q30",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Logitech G435 Lightspeed",
+    "slug": "logitech-g435-lightspeed",
+    "brand": "Logitech",
+    "variant_label": "G435 Lightspeed",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Âm thanh",
+    "category_slug": "am-thanh",
+    "name": "Logitech G733 Lightspeed",
+    "slug": "logitech-g733-lightspeed",
+    "brand": "Logitech",
+    "variant_label": "G733 Lightspeed",
+    "photo": "/catalog/am-thanh.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Intel Core i5-12400F",
+    "slug": "intel-core-i5-12400f",
+    "brand": "Intel",
+    "variant_label": "Core i5-12400F",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Intel Core i5-13400F",
+    "slug": "intel-core-i5-13400f",
+    "brand": "Intel",
+    "variant_label": "Core i5-13400F",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Intel Core i7-14700K",
+    "slug": "intel-core-i7-14700k",
+    "brand": "Intel",
+    "variant_label": "Core i7-14700K",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Intel Core i9-14900K",
+    "slug": "intel-core-i9-14900k",
+    "brand": "Intel",
+    "variant_label": "Core i9-14900K",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Intel Core Ultra 5 245K",
+    "slug": "intel-core-ultra-5-245k",
+    "brand": "Intel",
+    "variant_label": "Core Ultra 5 245K",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Intel Core Ultra 7 265K",
+    "slug": "intel-core-ultra-7-265k",
+    "brand": "Intel",
+    "variant_label": "Core Ultra 7 265K",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "AMD Ryzen 5 5600",
+    "slug": "amd-ryzen-5-5600",
+    "brand": "AMD",
+    "variant_label": "Ryzen 5 5600",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "AMD Ryzen 5 7600",
+    "slug": "amd-ryzen-5-7600",
+    "brand": "AMD",
+    "variant_label": "Ryzen 5 7600",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "AMD Ryzen 7 7700",
+    "slug": "amd-ryzen-7-7700",
+    "brand": "AMD",
+    "variant_label": "Ryzen 7 7700",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "AMD Ryzen 7 7800X3D",
+    "slug": "amd-ryzen-7-7800x3d",
+    "brand": "AMD",
+    "variant_label": "Ryzen 7 7800X3D",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "AMD Ryzen 7 9800X3D",
+    "slug": "amd-ryzen-7-9800x3d",
+    "brand": "AMD",
+    "variant_label": "Ryzen 7 9800X3D",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "ASUS Dual GeForce RTX 4060 OC 8GB",
+    "slug": "asus-dual-geforce-rtx-4060-oc-8gb",
+    "brand": "ASUS",
+    "variant_label": "Dual GeForce RTX 4060 OC 8GB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "MSI GeForce RTX 4070 SUPER Ventus 2X",
+    "slug": "msi-geforce-rtx-4070-super-ventus-2x",
+    "brand": "MSI",
+    "variant_label": "GeForce RTX 4070 SUPER Ventus 2X",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Gigabyte GeForce RTX 5070 Gaming OC",
+    "slug": "gigabyte-geforce-rtx-5070-gaming-oc",
+    "brand": "Gigabyte",
+    "variant_label": "GeForce RTX 5070 Gaming OC",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "ASUS TUF Gaming GeForce RTX 5070 Ti",
+    "slug": "asus-tuf-gaming-geforce-rtx-5070-ti",
+    "brand": "ASUS",
+    "variant_label": "TUF Gaming GeForce RTX 5070 Ti",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "MSI GeForce RTX 5080 Gaming Trio",
+    "slug": "msi-geforce-rtx-5080-gaming-trio",
+    "brand": "MSI",
+    "variant_label": "GeForce RTX 5080 Gaming Trio",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Sapphire Pulse Radeon RX 7600",
+    "slug": "sapphire-pulse-radeon-rx-7600",
+    "brand": "Sapphire",
+    "variant_label": "Pulse Radeon RX 7600",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Sapphire Pulse Radeon RX 7800 XT",
+    "slug": "sapphire-pulse-radeon-rx-7800-xt",
+    "brand": "Sapphire",
+    "variant_label": "Pulse Radeon RX 7800 XT",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Sapphire Pulse Radeon RX 9070 XT",
+    "slug": "sapphire-pulse-radeon-rx-9070-xt",
+    "brand": "Sapphire",
+    "variant_label": "Pulse Radeon RX 9070 XT",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "ASUS PRIME B650M-A WIFI II",
+    "slug": "asus-prime-b650m-a-wifi-ii",
+    "brand": "ASUS",
+    "variant_label": "PRIME B650M-A WIFI II",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "ASUS TUF Gaming B650-PLUS WIFI",
+    "slug": "asus-tuf-gaming-b650-plus-wifi",
+    "brand": "ASUS",
+    "variant_label": "TUF Gaming B650-PLUS WIFI",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "MSI B650 Gaming Plus WIFI",
+    "slug": "msi-b650-gaming-plus-wifi",
+    "brand": "MSI",
+    "variant_label": "B650 Gaming Plus WIFI",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Gigabyte B650 AORUS Elite AX",
+    "slug": "gigabyte-b650-aorus-elite-ax",
+    "brand": "Gigabyte",
+    "variant_label": "B650 AORUS Elite AX",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "MSI PRO B760M-A WIFI",
+    "slug": "msi-pro-b760m-a-wifi",
+    "brand": "MSI",
+    "variant_label": "PRO B760M-A WIFI",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Kingston FURY Beast DDR4 16GB 3200MHz",
+    "slug": "kingston-fury-beast-ddr4-16gb-3200mhz",
+    "brand": "Kingston",
+    "variant_label": "FURY Beast DDR4 16GB 3200MHz",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Kingston FURY Beast DDR5 32GB 6000MHz",
+    "slug": "kingston-fury-beast-ddr5-32gb-6000mhz",
+    "brand": "Kingston",
+    "variant_label": "FURY Beast DDR5 32GB 6000MHz",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Corsair Vengeance DDR5 32GB 6000MHz",
+    "slug": "corsair-vengeance-ddr5-32gb-6000mhz",
+    "brand": "Corsair",
+    "variant_label": "Vengeance DDR5 32GB 6000MHz",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "G.Skill Trident Z5 RGB DDR5 32GB",
+    "slug": "g-skill-trident-z5-rgb-ddr5-32gb",
+    "brand": "G.Skill",
+    "variant_label": "Trident Z5 RGB DDR5 32GB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "ADATA XPG Lancer Blade DDR5 32GB",
+    "slug": "adata-xpg-lancer-blade-ddr5-32gb",
+    "brand": "ADATA",
+    "variant_label": "XPG Lancer Blade DDR5 32GB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Samsung 990 PRO NVMe SSD 1TB",
+    "slug": "samsung-990-pro-nvme-ssd-1tb",
+    "brand": "Samsung",
+    "variant_label": "990 PRO NVMe SSD 1TB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Samsung 990 PRO NVMe SSD 2TB",
+    "slug": "samsung-990-pro-nvme-ssd-2tb",
+    "brand": "Samsung",
+    "variant_label": "990 PRO NVMe SSD 2TB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Western Digital WD_BLACK SN850X 1TB",
+    "slug": "western-digital-wd-black-sn850x-1tb",
+    "brand": "Western Digital",
+    "variant_label": "WD_BLACK SN850X 1TB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Kingston NV2 NVMe SSD 1TB",
+    "slug": "kingston-nv2-nvme-ssd-1tb",
+    "brand": "Kingston",
+    "variant_label": "NV2 NVMe SSD 1TB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Crucial P3 Plus NVMe SSD 1TB",
+    "slug": "crucial-p3-plus-nvme-ssd-1tb",
+    "brand": "Crucial",
+    "variant_label": "P3 Plus NVMe SSD 1TB",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Corsair RM750e 750W",
+    "slug": "corsair-rm750e-750w",
+    "brand": "Corsair",
+    "variant_label": "RM750e 750W",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Corsair RM850e 850W",
+    "slug": "corsair-rm850e-850w",
+    "brand": "Corsair",
+    "variant_label": "RM850e 850W",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Cooler Master MWE Gold 750 V2",
+    "slug": "cooler-master-mwe-gold-750-v2",
+    "brand": "Cooler Master",
+    "variant_label": "MWE Gold 750 V2",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "MSI MAG A750GL PCIE5",
+    "slug": "msi-mag-a750gl-pcie5",
+    "brand": "MSI",
+    "variant_label": "MAG A750GL PCIE5",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Seasonic FOCUS GX-750",
+    "slug": "seasonic-focus-gx-750",
+    "brand": "Seasonic",
+    "variant_label": "FOCUS GX-750",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Dell P2422H 24-inch Monitor",
+    "slug": "dell-p2422h-24-inch-monitor",
+    "brand": "Dell",
+    "variant_label": "P2422H 24-inch Monitor",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Dell S2722DC 27-inch Monitor",
+    "slug": "dell-s2722dc-27-inch-monitor",
+    "brand": "Dell",
+    "variant_label": "S2722DC 27-inch Monitor",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "LG 27GP850-B UltraGear",
+    "slug": "lg-27gp850-b-ultragear",
+    "brand": "LG",
+    "variant_label": "27GP850-B UltraGear",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "ASUS TUF Gaming VG27AQ",
+    "slug": "asus-tuf-gaming-vg27aq",
+    "brand": "ASUS",
+    "variant_label": "TUF Gaming VG27AQ",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Samsung Odyssey G5 27-inch",
+    "slug": "samsung-odyssey-g5-27-inch",
+    "brand": "Samsung",
+    "variant_label": "Odyssey G5 27-inch",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "MSI G274QPF-QD Monitor",
+    "slug": "msi-g274qpf-qd-monitor",
+    "brand": "MSI",
+    "variant_label": "G274QPF-QD Monitor",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "NZXT H5 Flow Case",
+    "slug": "nzxt-h5-flow-case",
+    "brand": "NZXT",
+    "variant_label": "H5 Flow Case",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Corsair 4000D Airflow Case",
+    "slug": "corsair-4000d-airflow-case",
+    "brand": "Corsair",
+    "variant_label": "4000D Airflow Case",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "DeepCool AK400 CPU Cooler",
+    "slug": "deepcool-ak400-cpu-cooler",
+    "brand": "DeepCool",
+    "variant_label": "AK400 CPU Cooler",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Noctua NH-D15 CPU Cooler",
+    "slug": "noctua-nh-d15-cpu-cooler",
+    "brand": "Noctua",
+    "variant_label": "NH-D15 CPU Cooler",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "PC và linh kiện",
+    "category_slug": "pc-linh-kien",
+    "name": "Arctic Liquid Freezer III 240",
+    "slug": "arctic-liquid-freezer-iii-240",
+    "brand": "Arctic",
+    "variant_label": "Liquid Freezer III 240",
+    "photo": "/catalog/pc-linh-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech MX Anywhere 3S",
+    "slug": "logitech-mx-anywhere-3s",
+    "brand": "Logitech",
+    "variant_label": "MX Anywhere 3S",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech G Pro X Superlight 2",
+    "slug": "logitech-g-pro-x-superlight-2",
+    "brand": "Logitech",
+    "variant_label": "G Pro X Superlight 2",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech G502 X",
+    "slug": "logitech-g502-x",
+    "brand": "Logitech",
+    "variant_label": "G502 X",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech G304 Lightspeed",
+    "slug": "logitech-g304-lightspeed",
+    "brand": "Logitech",
+    "variant_label": "G304 Lightspeed",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Razer DeathAdder V3",
+    "slug": "razer-deathadder-v3",
+    "brand": "Razer",
+    "variant_label": "DeathAdder V3",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Razer Viper V3 Pro",
+    "slug": "razer-viper-v3-pro",
+    "brand": "Razer",
+    "variant_label": "Viper V3 Pro",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Razer Basilisk V3",
+    "slug": "razer-basilisk-v3",
+    "brand": "Razer",
+    "variant_label": "Basilisk V3",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech MX Keys S",
+    "slug": "logitech-mx-keys-s",
+    "brand": "Logitech",
+    "variant_label": "MX Keys S",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech G Pro X TKL",
+    "slug": "logitech-g-pro-x-tkl",
+    "brand": "Logitech",
+    "variant_label": "G Pro X TKL",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Keychron K2 Wireless Keyboard",
+    "slug": "keychron-k2-wireless-keyboard",
+    "brand": "Keychron",
+    "variant_label": "K2 Wireless Keyboard",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Keychron K3 Low Profile Keyboard",
+    "slug": "keychron-k3-low-profile-keyboard",
+    "brand": "Keychron",
+    "variant_label": "K3 Low Profile Keyboard",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Keychron K8 Pro Keyboard",
+    "slug": "keychron-k8-pro-keyboard",
+    "brand": "Keychron",
+    "variant_label": "K8 Pro Keyboard",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Keychron Q1 Mechanical Keyboard",
+    "slug": "keychron-q1-mechanical-keyboard",
+    "brand": "Keychron",
+    "variant_label": "Q1 Mechanical Keyboard",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Razer BlackWidow V4",
+    "slug": "razer-blackwidow-v4",
+    "brand": "Razer",
+    "variant_label": "BlackWidow V4",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Razer Huntsman V3 Pro",
+    "slug": "razer-huntsman-v3-pro",
+    "brand": "Razer",
+    "variant_label": "Huntsman V3 Pro",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Anker Nano USB-C Charger 30W",
+    "slug": "anker-nano-usb-c-charger-30w",
+    "brand": "Anker",
+    "variant_label": "Nano USB-C Charger 30W",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Anker Nano USB-C Charger 65W",
+    "slug": "anker-nano-usb-c-charger-65w",
+    "brand": "Anker",
+    "variant_label": "Nano USB-C Charger 65W",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Anker Prime USB-C Charger 100W",
+    "slug": "anker-prime-usb-c-charger-100w",
+    "brand": "Anker",
+    "variant_label": "Prime USB-C Charger 100W",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "UGREEN Nexode USB-C Charger 65W",
+    "slug": "ugreen-nexode-usb-c-charger-65w",
+    "brand": "UGREEN",
+    "variant_label": "Nexode USB-C Charger 65W",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "UGREEN Nexode USB-C Charger 100W",
+    "slug": "ugreen-nexode-usb-c-charger-100w",
+    "brand": "UGREEN",
+    "variant_label": "Nexode USB-C Charger 100W",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Anker PowerCore 20000mAh",
+    "slug": "anker-powercore-20000mah",
+    "brand": "Anker",
+    "variant_label": "PowerCore 20000mAh",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Xiaomi 20000mAh Power Bank",
+    "slug": "xiaomi-20000mah-power-bank",
+    "brand": "Xiaomi",
+    "variant_label": "20000mAh Power Bank",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Samsung Portable SSD T7 1TB",
+    "slug": "samsung-portable-ssd-t7-1tb",
+    "brand": "Samsung",
+    "variant_label": "Portable SSD T7 1TB",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Samsung Portable SSD T9 2TB",
+    "slug": "samsung-portable-ssd-t9-2tb",
+    "brand": "Samsung",
+    "variant_label": "Portable SSD T9 2TB",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "SanDisk Extreme Portable SSD 1TB",
+    "slug": "sandisk-extreme-portable-ssd-1tb",
+    "brand": "SanDisk",
+    "variant_label": "Extreme Portable SSD 1TB",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech C920 HD Pro Webcam",
+    "slug": "logitech-c920-hd-pro-webcam",
+    "brand": "Logitech",
+    "variant_label": "C920 HD Pro Webcam",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "Logitech Brio 4K Webcam",
+    "slug": "logitech-brio-4k-webcam",
+    "brand": "Logitech",
+    "variant_label": "Brio 4K Webcam",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "name": "TP-Link Archer AX55",
+    "slug": "tp-link-archer-ax55",
+    "brand": "TP-Link",
+    "variant_label": "Archer AX55",
+    "photo": "/catalog/phu-kien.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Sony PlayStation 5 Slim Disc Edition",
+    "slug": "sony-playstation-5-slim-disc-edition",
+    "brand": "Sony",
+    "variant_label": "PlayStation 5 Slim Disc Edition",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Sony PlayStation 5 Pro",
+    "slug": "sony-playstation-5-pro",
+    "brand": "Sony",
+    "variant_label": "PlayStation 5 Pro",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Sony DualSense Wireless Controller",
+    "slug": "sony-dualsense-wireless-controller",
+    "brand": "Sony",
+    "variant_label": "DualSense Wireless Controller",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Sony PlayStation Portal",
+    "slug": "sony-playstation-portal",
+    "brand": "Sony",
+    "variant_label": "PlayStation Portal",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Nintendo Switch 2",
+    "slug": "nintendo-switch-2",
+    "brand": "Nintendo",
+    "variant_label": "Switch 2",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Nintendo Joy-Con Controller",
+    "slug": "nintendo-joy-con-controller",
+    "brand": "Nintendo",
+    "variant_label": "Joy-Con Controller",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Microsoft Xbox Series X",
+    "slug": "microsoft-xbox-series-x",
+    "brand": "Microsoft",
+    "variant_label": "Xbox Series X",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Microsoft Xbox Series S",
+    "slug": "microsoft-xbox-series-s",
+    "brand": "Microsoft",
+    "variant_label": "Xbox Series S",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Microsoft Xbox Wireless Controller",
+    "slug": "microsoft-xbox-wireless-controller",
+    "brand": "Microsoft",
+    "variant_label": "Xbox Wireless Controller",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "Valve Steam Deck OLED",
+    "slug": "valve-steam-deck-oled",
+    "brand": "Valve",
+    "variant_label": "Steam Deck OLED",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "ASUS ROG Ally",
+    "slug": "asus-rog-ally",
+    "brand": "ASUS",
+    "variant_label": "ROG Ally",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  },
+  {
+    "category": "Gaming",
+    "category_slug": "gaming",
+    "name": "ASUS ROG Ally X",
+    "slug": "asus-rog-ally-x",
+    "brand": "ASUS",
+    "variant_label": "ROG Ally X",
+    "photo": "/catalog/gaming.svg",
+    "photo_type": "illustration"
+  }
+]

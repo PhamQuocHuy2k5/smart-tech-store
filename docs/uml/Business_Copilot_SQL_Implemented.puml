@@ -1,0 +1,22 @@
+@startuml
+skinparam shadowing false
+actor "Admin" as Admin
+participant "React: BusinessCopilotPanel" as UI
+participant "ASP.NET API: DecisionSupport" as API
+database "SQL Server" as DB
+Admin -> UI : Select or type question
+UI -> API : POST /api/admin/copilot/ask\n{question} + JWT
+API -> API : Validate AdminOnly + length
+API -> API : Match finite read-only intents
+alt Recognized intent
+ API -> DB : EF query (no arbitrary SQL)
+ DB --> API : Orders, costs or inventory
+ API -> API : Derive explanation from facts
+ API --> UI : mode=rule-based-sql\nsupported=true, answer, facts
+else Unsupported intent
+ API --> UI : supported=false + supported topics
+end
+UI --> Admin : Answer or actionable explanation
+note over API: No LLM or trained model claimed;
+no business writes
+@enduml

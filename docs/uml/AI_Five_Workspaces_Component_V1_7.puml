@@ -1,0 +1,34 @@
+@startuml
+skinparam componentStyle rectangle
+left to right direction
+actor "Customer" as Customer
+actor "Admin" as Admin
+package "React STS AI Workspaces" {
+  component "Shopping Assistant\n(đã có chat catalog)" as Shop
+  component "PC & Device Advisor\n(chỉ có catalog; PC Builder chưa có)" as PC
+  component "Demand & Inventory\n(forecast, inventory, monitoring)" as Demand
+  component "Customer & Risk\n(chưa có ML)" as Risk
+  component "Business Copilot\n(báo cáo có; LLM chưa có)" as Copilot
+}
+component "ASP.NET Core API\nJWT + RBAC" as API
+ database "SQL Server" as DB
+component "Python FastAPI\nForecast / Simulation" as ML
+Customer --> Shop
+Customer --> PC
+Admin --> Demand
+Admin --> Risk
+Admin --> Copilot
+Shop --> API : /api/ai/chat
+PC --> API : /api/products
+Demand --> API : /api/admin/forecast/* etc.
+Risk --> API : /api/admin/orders (view only)
+Copilot --> API : /api/admin/analytics (reports only)
+API --> DB
+API --> ML : authenticated internal calls
+note bottom of PC
+  No implemented PC Builder or image embeddings.
+end note
+note bottom of Risk
+  No fraud/churn model is claimed.
+end note
+@enduml

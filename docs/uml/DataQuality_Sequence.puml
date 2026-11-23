@@ -1,0 +1,28 @@
+@startuml
+hide footbox
+title AD-QUALITY - Admin kiểm tra chất lượng dữ liệu
+actor "Quản trị viên" as Admin
+boundary "React DataQualityPanel" as UI
+control "ASP.NET Core API" as API
+database "SQL Server" as DB
+Admin -> UI: Mở mục Chất lượng dữ liệu
+UI -> API: GET /api/admin/data-quality\nBearer token
+activate API
+API -> API: Xác thực JWT và vai trò Admin
+alt Không có quyền
+  API --> UI: 401/403
+  UI --> Admin: Hiển thị lỗi truy cập
+else Có quyền
+  API -> DB: Truy vấn sản phẩm, SKU, kho, lịch sử bán
+  DB --> API: Các bản ghi nghiệp vụ
+  API -> API: Kiểm tra quy tắc, phân loại mức độ
+  API --> UI: JSON tổng hợp và danh sách issues
+  UI --> Admin: Bảng cảnh báo + bộ lọc
+end
+deactivate API
+note right of API
+  API chỉ đọc dữ liệu.
+  Không sửa sản phẩm hoặc tồn kho.
+  Không gọi phân tích quy tắc là ML.
+end note
+@enduml

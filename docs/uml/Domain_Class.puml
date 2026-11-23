@@ -1,0 +1,91 @@
+@startuml
+skinparam classAttributeIconSize 0
+title SMART TECH STORE - Domain class model (implemented subset V0.4)
+class AppUser {
+  +Id: int
+  +Email: string
+  +Role: string
+  +MarketingOptIn: bool
+}
+class Category {
+  +Id: int
+  +Name: string
+  +Slug: string
+}
+class Product {
+  +Id: int
+  +Name: string
+  +Slug: string
+  +Active: bool
+}
+class ProductVariant {
+  +Id: int
+  +SKU: string
+  +Price: decimal
+  +Cost: decimal
+  +Active: bool
+}
+class InventoryBalance {
+  +ProductVariantId: int
+  +OnHand: int
+  +Reserved: int
+  +RowVersion: byte[]
+}
+class CartItem {
+  +UserId: int
+  +VariantId: int
+  +Quantity: int
+}
+class Order {
+  +Id: long
+  +Number: string
+  +Status: string
+  +PaymentStatus: string
+  +Total: decimal
+}
+class OrderItem {
+  +Quantity: int
+  +UnitPrice: decimal
+  +UnitCost: decimal
+}
+class DailySale {
+  +VariantId: int
+  +DateUtc: DateTime
+  +Units: int
+  +Stockout: bool
+}
+class ForecastRun {
+  +ModelVersion: string
+  +BaselineMae: double
+  +ModelMae: double
+}
+class DemandForecast {
+  +WeekStart: DateTime
+  +PredictedUnits: double
+}
+class ReplenishmentSuggestion {
+  +SuggestedQty: int
+  +Status: string
+}
+Category "1" -- "0..*" Product : classifies
+Product "1" *-- "0..*" ProductVariant : variants
+ProductVariant "1" -- "0..1" InventoryBalance : stock record
+AppUser "1" -- "0..*" CartItem : maintains
+ProductVariant "1" -- "0..*" CartItem : selected
+AppUser "1" -- "0..*" Order : places
+Order "1" *-- "1..*" OrderItem : items
+ProductVariant "1" -- "0..*" OrderItem : sold variant
+ProductVariant "1" -- "0..*" DailySale : historical activity
+ForecastRun "1" -- "0..*" DemandForecast : produced
+ForecastRun "1" -- "0..*" ReplenishmentSuggestion : proposed
+ProductVariant "1" -- "0..*" DemandForecast : target
+ProductVariant "1" -- "0..*" ReplenishmentSuggestion : SKU
+note right of InventoryBalance
+  Available = OnHand - Reserved
+  Database rowversion used for optimistic concurrency.
+end note
+note bottom of ForecastRun
+  This models existing persistence classes,
+  NOT a claim of verified end-to-end deployment.
+end note
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+skinparam shadowing false
+title Xem trước đề xuất nhập kho - từ dự báo đã lưu
+actor "Quản trị viên" as Admin
+boundary "React Admin" as UI
+control "ASP.NET Core API" as API
+database "SQL Server" as DB
+control "FastAPI Replenishment" as AI
+Admin -> UI: Chọn SKU và tham số nhập hàng
+UI -> API: POST /admin/replenishment/preview/{variantId}
+activate API
+API -> API: Xác thực JWT và vai trò Admin
+API -> DB: Đọc tồn khả dụng SKU
+DB --> API: Số lượng và giá vốn
+API -> DB: Đọc dự báo mới nhất của SKU
+DB --> API: Dự báo theo tuần
+alt Chưa có dự báo hợp lệ
+  API --> UI: 409 Conflict + lý do
+else Đã có dữ liệu
+  API -> AI: POST /internal/replenishment/preview
+  activate AI
+  AI -> AI: Ràng buộc horizon, ngân sách, MOQ, pack size
+  AI --> API: Số lượng đề xuất + giải thích
+  deactivate AI
+  API --> UI: 200 OK - kết quả xem trước
+  UI --> Admin: Hiển thị nhu cầu, tồn kho, chi phí, giới hạn
+end
+note over API, DB
+  Không tạo phiếu nhập, không thay đổi tồn kho.
+  Admin phải duyệt ở quy trình khác.
+end note
+deactivate API
+@enduml

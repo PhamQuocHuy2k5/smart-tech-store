@@ -1,0 +1,60 @@
+TAP version 13
+# (node:6400) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: compatible configuration passes all deterministic checks
+ok 1 - compatible configuration passes all deterministic checks
+  ---
+  duration_ms: 1.129348
+  type: 'test'
+  ...
+# Subtest: CPU socket mismatch blocks compatibility
+ok 2 - CPU socket mismatch blocks compatibility
+  ---
+  duration_ms: 0.161894
+  type: 'test'
+  ...
+# Subtest: RAM generation mismatch blocks compatibility
+ok 3 - RAM generation mismatch blocks compatibility
+  ---
+  duration_ms: 0.202703
+  type: 'test'
+  ...
+# Subtest: case form factor incompatibility detected
+ok 4 - case form factor incompatibility detected
+  ---
+  duration_ms: 0.647336
+  type: 'test'
+  ...
+# Subtest: GPU physical clearance too small detected
+ok 5 - GPU physical clearance too small detected
+  ---
+  duration_ms: 0.171744
+  type: 'test'
+  ...
+# Subtest: PSU under recommendation detected
+ok 6 - PSU under recommendation detected
+  ---
+  duration_ms: 0.116438
+  type: 'test'
+  ...
+# Subtest: missing socket marked review rather than pass
+ok 7 - missing socket marked review rather than pass
+  ---
+  duration_ms: 0.095778
+  type: 'test'
+  ...
+# Subtest: invalid numeric values do not pass
+ok 8 - invalid numeric values do not pass
+  ---
+  duration_ms: 0.619313
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 182.918727

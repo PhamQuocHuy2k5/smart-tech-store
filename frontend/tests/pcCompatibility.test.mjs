@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluatePcCompatibility} from '../src/pcCompatibility.ts';
+const base={cpuSocket:'AM5',boardSocket:'AM5',memoryType:'DDR5',boardMemoryType:'DDR5',boardFormFactor:'ATX',caseSupportedBoards:['ATX','Micro-ATX'],graphicsCardLengthMm:300,caseGpuClearanceMm:340,gpuRecommendedPsuW:750,powerSupplyW:850};
+test('compatible configuration passes all deterministic checks',()=>{const r=evaluatePcCompatibility(base);assert.equal(r.compatible,true);assert.equal(r.checks.length,5);});
+test('CPU socket mismatch blocks compatibility',()=>{const r=evaluatePcCompatibility({...base,boardSocket:'LGA1700'});assert.equal(r.compatible,false);assert.equal(r.checks.find(x=>x.id==='socket').level,'fail')});
+test('RAM generation mismatch blocks compatibility',()=>{const r=evaluatePcCompatibility({...base,boardMemoryType:'DDR4'});assert.equal(r.compatible,false);assert.equal(r.checks.find(x=>x.id==='ram').level,'fail')});
+test('case form factor incompatibility detected',()=>{const r=evaluatePcCompatibility({...base,caseSupportedBoards:['Mini-ITX']});assert.equal(r.compatible,false)});
+test('GPU physical clearance too small detected',()=>{const r=evaluatePcCompatibility({...base,caseGpuClearanceMm:270});assert.equal(r.compatible,false)});
+test('PSU under recommendation detected',()=>{const r=evaluatePcCompatibility({...base,powerSupplyW:650});assert.equal(r.compatible,false)});
+test('missing socket marked review rather than pass',()=>{const r=evaluatePcCompatibility({...base,cpuSocket:'  '});assert.equal(r.compatible,false);assert.equal(r.checks[0].level,'needs_review')});
+test('invalid numeric values do not pass',()=>{const r=evaluatePcCompatibility({...base,graphicsCardLengthMm:-1,powerSupplyW:Number.NaN});assert.equal(r.compatible,false);assert.equal(r.checks.filter(x=>x.level==='needs_review').length,2)});

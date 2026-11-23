@@ -1,0 +1,34 @@
+@startuml
+hide footbox
+title COD checkout: repeat request and cancellation
+actor Customer
+participant "React checkout" as UI
+participant "ASP.NET Core API" as API
+database "SQL Server" as DB
+Customer -> UI: Confirm COD order
+UI -> API: POST /api/orders\nIdempotency-Key
+API -> API: Validate recipient, phone, address
+API -> DB: Find order by (UserId, request key)
+alt Existing order with same data
+ DB --> API: Previous order
+ API --> UI: 200 OK (replayed)
+else Existing order with changed data
+ DB --> API: Previous order with different details
+ API --> UI: 409 Conflict
+else New request
+ API -> DB: Begin SERIALIZABLE transaction
+ API -> DB: Recheck key and load cart + SKU inventory
+ alt Insufficient inventory
+  API --> UI: 409 Conflict (rollback)
+ else Available
+  API -> DB: Reserve inventory, create order, remove cart
+  API -> DB: Write notification + mail outbox
+  API -> DB: Commit
+  API --> UI: 201 Created
+ end
+end
+note over API,DB
+Concurrency contention and unique-index collisions
+still require SQL Server integration testing.
+end note
+@enduml

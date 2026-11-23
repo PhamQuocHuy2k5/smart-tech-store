@@ -1,0 +1,36 @@
+@startuml
+!theme plain
+title V0.7 — Dự báo với validation lựa chọn mô hình và test độc lập
+actor Admin
+boundary "React Admin" as UI
+control "ASP.NET Forecast API" as API
+database "SQL Server" as DB
+control "FastAPI Forecast" as ML
+participant "Baseline MA4" as BA
+participant "Random Forest" as RF
+Admin -> UI: Chạy dự báo
+UI -> API: POST /api/admin/forecast/run
+API -> DB: SELECT DailySales (SKU/date/units/stockout)
+DB --> API: Lịch sử theo thời gian
+API -> ML: POST /internal/forecast/run
+note over ML: Chuỗi >= 20 tuần liên tục,\nkhông dùng tuần thiếu để suy ra 0
+loop Theo SKU
+ ML -> ML: Chia train / validation 4 tuần / test 4 tuần
+ ML -> BA: Validation theo expanding origin
+ BA --> ML: Validation prediction
+ ML -> RF: Validation theo expanding origin
+ RF --> ML: Validation prediction
+ ML -> ML: Chọn model dựa trên validation MAE
+ ML -> BA: Dự báo trên test theo tuần
+ BA --> ML: Test predictions
+ ML -> RF: Dự báo trên test theo tuần
+ RF --> ML: Test predictions
+ ML -> ML: Tính MAE, RMSE, WAPE trên test
+ ML -> ML: Refit phương pháp đã chọn\nvà dự báo 4 tuần tương lai
+end
+ML --> API: metrics + evaluation + forecasts
+API -> DB: Ghi ForecastRun, DemandForecast, Replenishment
+DB --> API: Đã lưu
+API --> UI: Trả kết quả chạy
+UI --> Admin: Hiển thị dữ liệu đánh giá
+@enduml

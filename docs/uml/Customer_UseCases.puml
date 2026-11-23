@@ -1,0 +1,35 @@
+@startuml
+left to right direction
+title SMART TECH STORE - Customer Use Cases (implemented scope V0.4)
+actor "Khách hàng" as Customer
+actor "Quản trị viên" as Admin
+rectangle "SMART TECH STORE" {
+  usecase "Xem sản phẩm" as UC1
+  usecase "Tìm kiếm sản phẩm" as UC2
+  usecase "Đăng ký / Đăng nhập" as UC3
+  usecase "Quản lý giỏ hàng" as UC4
+  usecase "Đặt đơn COD" as UC5
+  usecase "Kiểm tra tồn SKU" as UC6
+  usecase "Xem lịch sử đơn" as UC7
+  usecase "Chat tư vấn sản phẩm" as UC8
+  usecase "Quản lý đơn hàng" as UC9
+  usecase "Nhận hàng vào kho" as UC10
+  usecase "Chạy dự báo nhu cầu" as UC11
+  usecase "Xem đề xuất nhập kho" as UC12
+}
+Customer --> UC1
+Customer --> UC2
+Customer --> UC3
+Customer --> UC4
+Customer --> UC5
+Customer --> UC7
+Customer --> UC8
+UC5 ..> UC6 : <<include>>
+Admin --> UC9
+Admin --> UC10
+Admin --> UC11
+Admin --> UC12
+note bottom of UC8
+  LLM optional; otherwise rule-based catalog lookup.
+end note
+@enduml

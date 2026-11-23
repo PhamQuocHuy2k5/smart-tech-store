@@ -1,0 +1,12 @@
+using Microsoft.EntityFrameworkCore;
+namespace SmartTech.Api;
+public class StoreDb(DbContextOptions<StoreDb> options):DbContext(options) {
+ public DbSet<AppUser> Users=>Set<AppUser>(); public DbSet<Category> Categories=>Set<Category>(); public DbSet<Product> Products=>Set<Product>(); public DbSet<ProductVariant> Variants=>Set<ProductVariant>(); public DbSet<InventoryBalance> Inventory=>Set<InventoryBalance>(); public DbSet<StockMovement> StockMovements=>Set<StockMovement>(); public DbSet<CartItem> CartItems=>Set<CartItem>(); public DbSet<Order> Orders=>Set<Order>(); public DbSet<OrderItem> OrderItems=>Set<OrderItem>(); public DbSet<DailySale> DailySales=>Set<DailySale>(); public DbSet<ForecastRun> ForecastRuns=>Set<ForecastRun>(); public DbSet<DemandForecast> Forecasts=>Set<DemandForecast>(); public DbSet<ReplenishmentSuggestion> Replenishments=>Set<ReplenishmentSuggestion>(); public DbSet<Notification> Notifications=>Set<Notification>(); public DbSet<MailOutbox> MailOutbox=>Set<MailOutbox>(); public DbSet<Warranty> Warranties=>Set<Warranty>(); public DbSet<AuditLog> AuditLogs=>Set<AuditLog>();
+ protected override void OnModelCreating(ModelBuilder m){
+  m.Entity<AppUser>().HasIndex(x=>x.Email).IsUnique(); m.Entity<Product>().HasIndex(x=>x.Slug).IsUnique(); m.Entity<Category>().HasIndex(x=>x.Slug).IsUnique(); m.Entity<ProductVariant>().HasIndex(x=>x.SKU).IsUnique(); m.Entity<Order>().HasIndex(x=>x.Number).IsUnique(); m.Entity<Order>().HasIndex(x=>new{x.UserId,x.ClientRequestId}).IsUnique().HasFilter("[ClientRequestId] IS NOT NULL"); m.Entity<CartItem>().HasIndex(x=>new{x.UserId,x.VariantId}).IsUnique(); m.Entity<Notification>().HasIndex(x=>x.DedupKey).IsUnique(); m.Entity<MailOutbox>().HasIndex(x=>x.DedupKey).IsUnique(); m.Entity<DailySale>().HasIndex(x=>new{x.VariantId,x.DateUtc}).IsUnique(); m.Entity<Warranty>().HasIndex(x=>x.Code).IsUnique();
+  m.Entity<ProductVariant>().HasOne(x=>x.Inventory).WithOne(x=>x.Variant).HasForeignKey<InventoryBalance>(x=>x.ProductVariantId).OnDelete(DeleteBehavior.Restrict);
+  m.Entity<OrderItem>().HasOne(x=>x.Order).WithMany(x=>x.Items).HasForeignKey(x=>x.OrderId);
+  m.Entity<InventoryBalance>().ToTable(t=>t.HasCheckConstraint("CK_Inventory", "[OnHand] >= 0 AND [Reserved] >= 0 AND [Reserved] <= [OnHand]"));
+  m.Entity<CartItem>().HasOne(x=>x.Variant).WithMany().HasForeignKey(x=>x.VariantId).OnDelete(DeleteBehavior.Restrict);
+ }
+}

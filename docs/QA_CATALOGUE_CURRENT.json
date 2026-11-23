@@ -1,0 +1,29 @@
+{
+  "source_listings": 250,
+  "distinct_slugs": 250,
+  "categories": {
+    "Laptop": 40,
+    "Điện thoại": 45,
+    "Phụ kiện": 30,
+    "Âm thanh": 30,
+    "Gaming": 15,
+    "Máy tính bảng": 20,
+    "Đồng hồ thông minh": 20,
+    "PC và linh kiện": 50
+  },
+  "category_illustrations": 233,
+  "external_image_file_references": 17,
+  "missing_local_art": [],
+  "api_has_readiness": true,
+  "frontend_discloses_fallback_art": true,
+  "windows_visible_launcher_exists": true,
+  "static_checks": {
+    "catalog_has_250_source_listings": true,
+    "no_duplicate_catalog_slugs": true,
+    "all_local_category_art_present": true,
+    "backend_health_endpoint_exists": true,
+    "image_fallback_is_explicit": true,
+    "visible_windows_launcher_present": true
+  },
+  "status": "PASS"
+}

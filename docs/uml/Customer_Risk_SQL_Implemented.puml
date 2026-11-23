@@ -1,0 +1,17 @@
+@startuml
+skinparam shadowing false
+actor "Admin" as Admin
+participant "React: CustomerRiskPanel" as UI
+participant "ASP.NET API: DecisionSupport" as API
+database "SQL Server: Orders / OrderItems / Inventory / Warranties" as DB
+Admin -> UI : Open Risk Intelligence
+UI -> API : GET /api/admin/risk/overview\nAuthorization: Bearer JWT
+API -> API : Verify AdminOnly
+API -> DB : Query last 90 days' orders + items
+DB --> API : Persisted business records
+API -> DB : Query inventory and warranties
+DB --> API : Persisted balances and warranties
+API -> API : Compute threshold flags\nLARGE_ORDER, RAPID_REPEAT
+API --> UI : JSON metrics + rule explanations
+UI --> Admin : Summary + flagged orders\n(no fraud verdict)
+@enduml

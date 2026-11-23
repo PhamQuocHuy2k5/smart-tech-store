@@ -1,0 +1,41 @@
+@startuml
+!theme plain
+title SD-AI-02 - Mô phỏng kịch bản tồn kho (không thay đổi dữ liệu)
+actor "Quản trị viên" as Admin
+boundary "React InventorySimulator" as UI
+control "ASP.NET Core Admin API" as API
+control "FastAPI Simulation" as AI
+database "SQL Server" as DB
+Admin -> UI: Chọn SKU, nhập kịch bản
+UI -> API: GET /api/admin/inventory
+API -> DB: Đọc InventoryBalance theo SKU
+DB --> API: OnHand, Reserved
+API --> UI: Available = OnHand - Reserved
+Admin -> UI: Chạy mô phỏng
+UI -> API: POST /api/admin/simulation/run
+activate API
+API -> API: Kiểm tra token + quyền Admin
+alt Không đủ quyền
+ API --> UI: 401/403
+else Được phép
+ API -> AI: POST /internal/simulation/run\n(x-internal-key, Scenario)
+ activate AI
+ AI -> AI: Kiểm tra ràng buộc đầu vào
+ alt Kịch bản không hợp lệ
+  AI --> API: 422
+ else Hợp lệ
+  loop Mỗi phương án nhập và mỗi tuần
+   AI -> AI: Monte Carlo demand & inventory
+  end
+  AI --> API: Kết quả và phương án đề xuất
+ end
+ deactivate AI
+ API --> UI: JSON hoặc lỗi tương ứng
+end
+deactivate API
+UI --> Admin: Hiển thị rủi ro, chi phí, giả định
+note over API,DB
+Không có thao tác ghi kho/phiếu nhập.
+Quyết định nhập hàng là quy trình riêng có phê duyệt.
+end note
+@enduml

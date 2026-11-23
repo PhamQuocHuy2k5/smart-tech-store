@@ -1,0 +1,51 @@
+@startuml
+' Source-grounded components for the checked V2.2 project; planned AI modules are intentionally omitted.
+title SMART TECH STORE — implemented component relationships (source-verified)
+left to right direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+actor "Customer / Admin" as Human
+node "Browser" {
+  component "React + TypeScript\nFrontend" as React
+  component "Catalog / Cart / Checkout\nAccount / Admin UI" as UI
+  component "Business Reports UI" as Reports
+  component "PC compatibility rules\n(client-side)" as PC
+}
+node "ASP.NET Core API" {
+  component "Authentication (JWT)" as JWT
+  component "Product / Cart / Order endpoints" as Ecommerce
+  component "Inventory + order transactions" as Inventory
+  component "BusinessAnalytics API / Excel" as Analytics
+  component "AI proxy / forecast endpoints" as Bridge
+}
+database "SQL Server\nSmartTechStore" as SQL
+node "Python FastAPI service" {
+  component "Demand forecast / evaluation" as Forecast
+  component "Replenishment preview" as Replenishment
+  component "Inventory simulator + monitoring" as Simulation
+}
+Human --> React
+React --> UI
+React --> Reports
+React --> PC
+UI --> Ecommerce : HTTPS / JSON (development HTTP)
+UI --> JWT : login / session
+Reports --> Analytics : JWT API / Excel
+Ecommerce --> Inventory
+Inventory --> SQL : EF Core
+Ecommerce --> SQL : EF Core
+JWT --> SQL : EF Core
+Analytics --> SQL : EF Core
+Bridge --> SQL : EF Core
+Bridge --> Forecast : internal HTTP + key
+Bridge --> Replenishment : internal HTTP + key
+Bridge --> Simulation : internal HTTP + key
+note bottom of PC
+  Deterministic client-side rules only.
+  No complete AI PC-building model yet.
+end note
+note bottom of Bridge
+  LLM integration optional and not
+  considered a verified RAG system.
+end note
+@enduml

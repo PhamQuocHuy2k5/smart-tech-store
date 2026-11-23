@@ -1,0 +1,14 @@
+PASS | admin risk endpoint exists
+PASS | admin copilot endpoint exists
+PASS | admin auth enforced
+PASS | read-only decision-support
+PASS | actual SQL-backed repository queries
+PASS | risk rules not labelled predictive
+PASS | copilot no arbitrary SQL or untrusted LLM
+PASS | API routes mapped by app
+PASS | risk view connected
+PASS | copilot view connected
+PASS | UI has loading + error state
+PASS | UI uses authenticated API client
+PASS | 250 catalog entries in seed
+PASS | 13 source-level checks; NO claim of runtime/E2E validation

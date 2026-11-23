@@ -1,0 +1,30 @@
+SMART TECH STORE V2.1 — Offline QA evidence
+UTC 2026-11-06 16:22:55
+
+CATALOG AND SOURCE CONTRACT
+PASS | 250 catalog entries
+PASS | 250 unique nonempty product slugs
+PASS | 8 category targets
+PASS | required product fields
+PASS | no public product cutoff under 250
+PASS | favorites/compare navigation
+PASS | checkout idempotency
+PASS | SQL and AI readiness endpoints
+PASS | PowerShell launcher present
+PASS | actual image placeholder policy
+
+CATALOG IMAGE ACCOUNTING:
+product-specific reference filenames: 17
+category illustration (NOT an actual product photo): 233
+Image licence and external availability were NOT checked by this offline tool.
+Storefront / backend / SQL Server end-to-end status: NOT TESTED
+RESULT: 10/10 static checks passed
+
+PYTHON AI TESTS
+.......................................                                  [100%]
+39 passed in 7.38s
+
+BACKEND: NOT RUN (.NET SDK not installed in execution environment)
+FRONTEND TSC/VITE: NOT RUN (npm packages unavailable due registry DNS EAI_AGAIN)
+SQL SERVER: NOT RUN (server unavailable in execution environment)
+E2E: NOT RUN
