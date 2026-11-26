@@ -92,3 +92,29 @@ This repository excludes environment secrets and build outputs through `.gitigno
 GitHub: https://github.com/PhamQuocHuy2k5
 
 This is an academic development project. Contributions and verified functionality should be evaluated using actual source and test evidence.
+
+
+
+<!-- PROJECT-OVERVIEW-START -->
+
+## Professional Project Overview
+
+### SMART TECH STORE
+
+SMART TECH STORE is a technology e-commerce platform designed to integrate online shopping, intelligent product discovery and business analytics.
+
+### Project Scope
+- Product catalog and intelligent product search
+- Shopping cart and order management
+- PC component compatibility analysis
+- Demand forecasting and inventory recommendations
+- Customer and sales analytics
+- Administrative dashboards and reporting
+
+### Technology Stack
+C#, ASP.NET Core, React, TypeScript, Python, FastAPI, SQL Server and machine learning.
+
+### Project Value
+Combines full-stack software engineering, artificial intelligence and data-driven retail management within a unified platform.
+
+<!-- PROJECT-OVERVIEW-END -->
